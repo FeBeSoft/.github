@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Courriel / Email
+    url: mailto:contact@fe-be.fr
+    about: Sans compte GitHub, écrivez à contact@fe-be.fr / Without a GitHub account, write to contact@fe-be.fr
+  - name: Site FeBe
+    url: https://www.fe-be.fr
+    about: Tous les logiciels FeBe et leurs sites / All FeBe software and their websites

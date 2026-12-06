@@ -1,0 +1,42 @@
+name: Signaler un problème / Report a problem
+description: Quelque chose ne marche pas comme prévu / Something does not work as expected
+labels: ["problème"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème ! Une capture et quelques lignes suffisent.
+        *Thanks for reporting! A screenshot and a few lines are enough.*
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: |
+        Dans le logiciel : À propos > « Copier les informations de version », puis collez ici.
+        *In the software: À propos (About) > "Copier les informations de version", then paste here.*
+    validations:
+      required: true
+  - type: input
+    id: systeme
+    attributes:
+      label: Système et matériel / System and hardware
+      description: Version de Windows, machine ou programmateur utilisé / Windows version, machine or programmer used
+      placeholder: "ex. Windows 11, Genmitsu 3018-PRO, TOP853..."
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que vous vouliez faire / What you wanted to do
+    validations:
+      required: true
+  - type: textarea
+    id: constate
+    attributes:
+      label: Ce qui s'est passé / What happened
+      description: Ajoutez une capture si possible (glisser-déposer ici) / Add a screenshot if you can (drag and drop here)
+    validations:
+      required: true
+  - type: textarea
+    id: fichiers
+    attributes:
+      label: Fichiers utiles / Useful files
+      description: Le fichier concerné, s'il peut être partagé (facultatif) / The related file, if it can be shared (optional)
