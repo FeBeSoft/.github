@@ -9,6 +9,7 @@ Fichiers communs à tous les dépôts FeBeSoft. GitHub les applique à chaque d�
 | `CONTRIBUTING.md` | comment donner un avis, signaler un problème ou proposer du code |
 | `SUPPORT.md` | où obtenir de l'aide |
 | `SECURITY.md` | versions suivies et signalement privé d'une faille |
+| `ACCESSIBILITY.md` | déclaration d'accessibilité : état réel, limites connues, signalement |
 | `PULL_REQUEST_TEMPLATE.md` | modèle proposé à l'ouverture d'une pull request |
 | `ISSUE_TEMPLATE/` | formulaires « Signaler un problème » et « Proposer une idée » |
 
